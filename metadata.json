@@ -1,0 +1,6 @@
+{
+  "name": "Orbit Hop",
+  "description": "A 3D orbital timing arcade game built with Three.js. Launch tangentially from planet to planet, hit perfect captures, and survive collapsing orbits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
